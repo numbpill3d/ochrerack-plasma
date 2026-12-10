@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Authors": [{"Name": "splicer scorn (voidrane)"}],
+        "Category": "",
+        "Description": "Ochre Rack: bevelled gunmetal panels, inset wells and khaki text, 2000s studio-software chrome",
+        "EnabledByDefault": true,
+        "Id": "OchreRack",
+        "License": "GPL-3.0-or-later",
+        "Name": "Ochre Rack",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}
